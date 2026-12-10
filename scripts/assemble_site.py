@@ -73,11 +73,11 @@ def write_installer_bundle(out: Path, repo: Path, version: str,
     # Every image includes all eleven runtime-selectable catalogs.
     leaves = [
         ("wireless-paper-v1_1-en", "firmware-v1_1-en.bin"),
-        ("wireless-paper-v1_1-es", "firmware-v1_1-es.bin"),
-        ("wireless-paper-v1_1-fr", "firmware-v1_1-fr.bin"),
+        # ("wireless-paper-v1_1-es", "firmware-v1_1-es.bin"),
+        # ("wireless-paper-v1_1-fr", "firmware-v1_1-fr.bin"),
         ("wireless-paper-v1_2-en", "firmware-v1_2-en.bin"),
-        ("wireless-paper-v1_2-es", "firmware-v1_2-es.bin"),
-        ("wireless-paper-v1_2-fr", "firmware-v1_2-fr.bin"),
+        # ("wireless-paper-v1_2-es", "firmware-v1_2-es.bin"),
+        # ("wireless-paper-v1_2-fr", "firmware-v1_2-fr.bin"),
     ]
     pio  = repo / ".pio" / "build"
     inst = repo / "install"

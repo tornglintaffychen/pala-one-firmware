@@ -58,6 +58,16 @@ void enter();
 // main loop on any screen where `allowSleep()` is true.
 void idleLightSleep(bool tightTick);
 
+// Lock-on-sleep mode. When true: Sleep::enter() engages the device lock
+// before entering deep sleep, so every sleep acts like a manual lock.
+bool lockOnSleep();
+void setLockOnSleep(bool val);
+
+// Hold-frame mode. A screen calls setHoldFrame(true) from its onSleep() to
+// keep whatever is on the e-ink panel through deep sleep instead of replacing
+// it with the screensaver. Not persisted; deep sleep reboots, so it resets.
+void setHoldFrame(bool hold);
+
 }  // namespace Sleep
 
 #endif  // PALA_UI_SLEEP_H

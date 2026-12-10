@@ -24,6 +24,7 @@ namespace Sleep {
 static int  s_idleSecs      = 120;
 static bool s_noScreensaver = false;
 static bool s_lockOnSleep   = false;
+static bool s_holdFrame     = false;  
 static constexpr const char* kKeyIdleSecs      = "cfg_sleep";
 static constexpr const char* kKeyNoScreensaver = "cfg_noscr";
 static constexpr const char* kKeyLockOnSleep   = "cfg_lck_slp";
@@ -57,6 +58,10 @@ void setNoScreensaver(bool val) {
 void setLockOnSleep(bool val) {
   s_lockOnSleep = val;
   prefs.putBool(kKeyLockOnSleep, val);
+}
+
+void setHoldFrame(bool hold) {
+  s_holdFrame = hold;
 }
 
 // Draw a padlock icon in the top-right corner so a user who has locked the
@@ -138,7 +143,7 @@ void enter() {
   // wouldn't appear until the next refresh (e.g. a button press on wake).
   if (s_lockOnSleep) Lock::engage();
 
-  if (s_noScreensaver && wasReading) {
+  if ((s_noScreensaver && wasReading) || s_holdFrame) {
     // Full refresh of the last page so it sits cleanly on the panel.
     // The reader's framebuffer content is still intact at this point.
     // Draw the lock badge on top of that framebuffer when locked — the badge

@@ -143,6 +143,8 @@
   "D_STATS_STREAK_LONGEST_FMT": "Rekord: %u  Sesje: %u",
   "D_STATUSBAR_MODE_FULL": "Pełny",
   "D_STATUSBAR_MODE_HIDDEN": "Ukryty",
+  "D_TAROT_EMPTY_L1": "No cards yet.",
+  "D_TAROT_EMPTY_L2": "Upload at /tarot",
   "D_STATUSBAR_MODE_MINIMAL": "Minimalny",
   "D_TOAST_BOOKMARK_AMBIGUOUS": "Kilka zakładek: użyj aplikacji",
   "D_TOAST_BOOKMARK_EXISTS": "Zakładka już istnieje",
@@ -562,5 +564,6 @@
   "D_WEB_WIFI_SAVE_BUTTON": "Zapisz sieć",
   "D_WEB_WIFI_SHOW_PASSWORD": "Pokaż hasło",
   "D_WEB_WIFI_SSID_LABEL": "SSID",
-  "D_WEB_WIFI_SSID_PLACEHOLDER": "Nazwa sieci"
+  "D_WEB_WIFI_SSID_PLACEHOLDER": "Nazwa sieci",
+  "D_MENU_TAROT": "Tarot"
 }

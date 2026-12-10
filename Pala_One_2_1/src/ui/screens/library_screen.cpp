@@ -24,6 +24,8 @@
 #include "src/ui/reader_actions.h"
 #include "src/ui/lock.h"
 #include "src/ui/sleep.h"
+#include "src/ui/screens/tarot_screen.h"
+
 // ============================================================================
 //  Library screen nav state
 //
@@ -142,6 +144,8 @@ static String entryLabel(const LibEntry &e) {
     return D_MENU_UPDATE;
   case LIB_ENTRY_UPLOAD:
     return D_MENU_UPLOAD;
+  case LIB_ENTRY_TAROT:
+    return D_MENU_TAROT;
   }
   return "";
 }
@@ -301,6 +305,9 @@ void LibraryScreen::onButton(const ButtonEvent &e) {
     return;
   case LIB_ENTRY_UPLOAD:
     nextScreen = &g_uploadScreen;
+    return;
+  case LIB_ENTRY_TAROT:
+    nextScreen = &g_tarotScreen;
     return;
   default:
     Serial.println("LibraryScreen: unhandled entry type " + String(sel.type));

@@ -144,6 +144,8 @@
   "D_STATUSBAR_MODE_FULL": "Completa",
   "D_STATUSBAR_MODE_HIDDEN": "Oculta",
   "D_STATUSBAR_MODE_MINIMAL": "Mínima",
+  "D_TAROT_EMPTY_L1": "No cards yet.",
+  "D_TAROT_EMPTY_L2": "Upload at /tarot",
   "D_TOAST_BOOKMARK_AMBIGUOUS": "Varios marcadores: app/web",
   "D_TOAST_BOOKMARK_EXISTS": "Marcapáginas ya existe",
   "D_TOAST_BOOKMARK_REMOVED": "Marcador eliminado",
@@ -562,5 +564,6 @@
   "D_WEB_WIFI_SAVE_BUTTON": "Guardar red",
   "D_WEB_WIFI_SHOW_PASSWORD": "Mostrar contraseña",
   "D_WEB_WIFI_SSID_LABEL": "SSID",
-  "D_WEB_WIFI_SSID_PLACEHOLDER": "Nombre de la red"
+  "D_WEB_WIFI_SSID_PLACEHOLDER": "Nombre de la red",
+  "D_MENU_TAROT": "Tarot"
 }

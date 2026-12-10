@@ -144,6 +144,8 @@
   "D_STATUSBAR_MODE_FULL": "Полная",
   "D_STATUSBAR_MODE_HIDDEN": "Скрыта",
   "D_STATUSBAR_MODE_MINIMAL": "Краткая",
+  "D_TAROT_EMPTY_L1": "No cards yet.",
+  "D_TAROT_EMPTY_L2": "Upload at /tarot",
   "D_TOAST_BOOKMARK_AMBIGUOUS": "Несколько закладок: приложение/веб",
   "D_TOAST_BOOKMARK_EXISTS": "Закладка уже есть",
   "D_TOAST_BOOKMARK_REMOVED": "Закладка удалена",
@@ -562,5 +564,6 @@
   "D_WEB_WIFI_SAVE_BUTTON": "Сохранить сеть",
   "D_WEB_WIFI_SHOW_PASSWORD": "Показать пароль",
   "D_WEB_WIFI_SSID_LABEL": "SSID",
-  "D_WEB_WIFI_SSID_PLACEHOLDER": "Имя сети"
+  "D_WEB_WIFI_SSID_PLACEHOLDER": "Имя сети",
+  "D_MENU_TAROT": "Таро"
 }

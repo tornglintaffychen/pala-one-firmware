@@ -16,6 +16,7 @@ bool isValidLibEntry(LibraryEntryType type, bool includeSystemEntries) {
     case LIB_ENTRY_LIST:
     case LIB_ENTRY_SETTINGS:
     case LIB_ENTRY_STATISTICS:
+    case LIB_ENTRY_TAROT:
     case LIB_ENTRY_UPDATE:
     case LIB_ENTRY_UPLOAD:
       return true;

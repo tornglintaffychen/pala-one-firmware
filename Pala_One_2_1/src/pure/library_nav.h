@@ -42,6 +42,7 @@ enum LibraryEntryType {
   LIB_ENTRY_FOLDER     = 0,
   LIB_ENTRY_LIST       = 3,
   LIB_ENTRY_SETTINGS   = 9,
+  LIB_ENTRY_TAROT      = 10,
   LIB_ENTRY_STATISTICS = 5,
   LIB_ENTRY_UPDATE     = 7,
   LIB_ENTRY_UPLOAD     = 8

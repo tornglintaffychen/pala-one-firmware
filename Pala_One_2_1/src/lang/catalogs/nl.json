@@ -144,6 +144,8 @@
   "D_STATUSBAR_MODE_FULL": "Volledig",
   "D_STATUSBAR_MODE_HIDDEN": "Verborgen",
   "D_STATUSBAR_MODE_MINIMAL": "Minimaal",
+  "D_TAROT_EMPTY_L1": "No cards yet.",
+  "D_TAROT_EMPTY_L2": "Upload at /tarot",
   "D_TOAST_BOOKMARK_AMBIGUOUS": "Meerdere bladwijzers: app/web",
   "D_TOAST_BOOKMARK_EXISTS": "Bladwijzer bestaat al",
   "D_TOAST_BOOKMARK_REMOVED": "Bladwijzer verwijderd",
@@ -562,5 +564,6 @@
   "D_WEB_WIFI_SAVE_BUTTON": "Netwerk opslaan",
   "D_WEB_WIFI_SHOW_PASSWORD": "Wachtwoord tonen",
   "D_WEB_WIFI_SSID_LABEL": "SSID",
-  "D_WEB_WIFI_SSID_PLACEHOLDER": "Netwerknaam"
+  "D_WEB_WIFI_SSID_PLACEHOLDER": "Netwerknaam",
+  "D_MENU_TAROT": "Tarot"
 }

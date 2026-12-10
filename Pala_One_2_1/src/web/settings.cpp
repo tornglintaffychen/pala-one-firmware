@@ -138,6 +138,8 @@ static const char *libraryMenuLabel(int value) {
     return D_MENU_UPLOAD;
   case LIB_ENTRY_SETTINGS:
     return D_MENU_SETTINGS;
+  case LIB_ENTRY_TAROT:
+    return D_MENU_TAROT;
   default:
     return D_WEB_LIBRARY_ORDER_HIDDEN;
   }
@@ -168,6 +170,7 @@ static void appendLibraryMenuSelect(String &out, int slotIndex, int current) {
   out += "' name='";
   out += nameId;
   out += "'>";
+
   appendLibraryMenuOption(out, kLibraryMenuHidden, D_WEB_LIBRARY_ORDER_HIDDEN, current);
   appendLibraryMenuOption(out, LIB_ENTRY_BOOKMARKS, libraryMenuLabel(LIB_ENTRY_BOOKMARKS), current);
   appendLibraryMenuOption(out, LIB_ENTRY_LIST, libraryMenuLabel(LIB_ENTRY_LIST), current);
@@ -178,6 +181,8 @@ static void appendLibraryMenuSelect(String &out, int slotIndex, int current) {
   appendLibraryMenuOption(out, LIB_ENTRY_UPLOAD, libraryMenuLabel(LIB_ENTRY_UPLOAD), current);
   appendLibraryMenuOption(out, LIB_ENTRY_UPDATE, libraryMenuLabel(LIB_ENTRY_UPDATE), current);
   appendLibraryMenuOption(out, LIB_ENTRY_SETTINGS, libraryMenuLabel(LIB_ENTRY_SETTINGS), current);
+  appendLibraryMenuOption(out, LIB_ENTRY_TAROT, libraryMenuLabel(LIB_ENTRY_TAROT), current);
+
   out += "</select></div>";
 }
 
