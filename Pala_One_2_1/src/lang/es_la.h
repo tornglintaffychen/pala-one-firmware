@@ -223,6 +223,7 @@
 #define D_WEB_NAV_SETTINGS          "Ajustes"
 #define D_WEB_NAV_FACTORY_RESET     "Reinicio de fábrica"
 #define D_WEB_NAV_BACK              "Atrás"
+#define D_WEB_NAV_TAROT             "Tarot"
 
 // ----------------------------------------------------------------------------
 //  Selector de tema en el encabezado

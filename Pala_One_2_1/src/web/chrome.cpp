@@ -103,7 +103,7 @@ String successPage(const String &title, const String &subtitle, const String &ba
   String out = webPageStart(
       title, subtitle,
       Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/files'>", D_WEB_NAV_FILES,
-                      "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a>"})
+                      "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"})
           .c_str());
   out += "<div class='banner-ok'>" + banner + "</div>";
   out += innerHtml;

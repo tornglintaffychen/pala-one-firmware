@@ -277,7 +277,7 @@ static void handleUploadSleepDone() {
 
   String inner;
   inner.reserve(500);
-  inner += Language::join({"<div class='card'><h2>", D_WEB_SLEEP_UPLOAD_HEADING, "</h2><p class='muted'>", D_WEB_SLEEP_UPLOAD_DESC, "</p><div class='actions'><a class='btn' href='/settings'>", D_WEB_BACK_TO_SETTINGS, "</a><a class='btn secondary' href='/'>", D_WEB_NAV_HOME, "</a></div></div>"}).c_str();
+  inner += Language::join({"<div class='card'><h2>", D_WEB_SLEEP_UPLOAD_HEADING, "</h2><p class='muted'>", D_WEB_SLEEP_UPLOAD_DESC, "</p><div class='actions'><a class='btn' href='/settings'>", D_WEB_BACK_TO_SETTINGS, "</a><a class='btn secondary' href='/'>", D_WEB_NAV_HOME, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a></div></div>"}).c_str();
 
   String page = successPage(
     D_WEB_UPLOAD_COMPLETE_HEADING,

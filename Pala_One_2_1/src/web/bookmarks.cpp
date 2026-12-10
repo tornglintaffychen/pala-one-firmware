@@ -51,7 +51,7 @@ static void handleBookmarksWeb() {
   String out = webPageStart(
       D_WEB_BOOKMARKS_HEADING, D_WEB_BOOKMARKS_SUBTITLE,
       Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/files'>", D_WEB_NAV_FILES,
-                      "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a>"})
+                      "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"})
           .c_str(),
       true);
 
@@ -201,7 +201,7 @@ static void handleViewBookmarkWeb() {
   String out = webPageStart(D_WEB_BOOKMARK_VIEW_HEADING, D_WEB_BOOKMARK_VIEW_SUBTITLE,
                             Language::join({"<a href='/bookmarks'>", D_WEB_BOOKMARK_VIEW_BACK_NAV,
                                             "</a><a href='/files'>", D_WEB_NAV_FILES,
-                                            "</a><a href='/'>", D_WEB_NAV_HOME, "</a>"})
+                                            "</a><a href='/'>", D_WEB_NAV_HOME, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"})
                                 .c_str(),
                             true);
 

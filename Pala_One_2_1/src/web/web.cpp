@@ -10,6 +10,7 @@
 #include "src/web/screensavers.h"
 #include "src/web/settings.h"
 #include "src/web/upload.h"
+#include "src/web/tarot_upload.h"
 
 // ============================================================================
 //  Web routes — split per topic across the files in this directory. This
@@ -27,5 +28,6 @@ void registerWebRoutes() {
   registerScreensaverRoutes(); // /screensavers and subroutes
   registerUploadRoutes();      // /upload, /upload-sleep (legacy)
   registerAppUploadRoutes();   // /upload-app
+  registerTarotRoutes();       // /tarot
   registerResetRoutes();       // /reset
 }

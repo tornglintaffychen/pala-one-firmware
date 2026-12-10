@@ -229,6 +229,7 @@
 #define D_WEB_NAV_SETTINGS          "Settings"
 #define D_WEB_NAV_FACTORY_RESET     "Factory reset"
 #define D_WEB_NAV_BACK              "Back"
+#define D_WEB_NAV_TAROT             "Tarot"
 
 // ----------------------------------------------------------------------------
 //  Theme toggle in the page header (src/web/chrome.cpp webPageStart). The

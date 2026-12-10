@@ -13,7 +13,7 @@ static void handleListWeb() {
   String out = webPageStart(
     D_WEB_LIST_HEADING,
     D_WEB_LIST_SUBTITLE,
-    Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/files'>", D_WEB_NAV_FILES, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a>"}).c_str(),
+    Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/files'>", D_WEB_NAV_FILES, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"}).c_str(),
     true
   );
 

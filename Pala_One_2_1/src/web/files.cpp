@@ -74,7 +74,7 @@ static void handleRoot() {
   String out = webPageStart(
     D_WEB_HOME_TITLE,
     subtitle,
-    Language::join({"<a href='/files'>", D_WEB_NAV_FILES, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/list'>", D_WEB_NAV_LIST, "</a><a href='/screensavers'>", D_WEB_NAV_SCREENSAVER, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/reset'>", D_WEB_NAV_FACTORY_RESET, "</a>"}).c_str()
+    Language::join({"<a href='/files'>", D_WEB_NAV_FILES, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/list'>", D_WEB_NAV_LIST, "</a><a href='/screensavers'>", D_WEB_NAV_SCREENSAVER, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/reset'>", D_WEB_NAV_FACTORY_RESET, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"}).c_str()
   );
 
   out += storageCardHtml();
@@ -99,7 +99,7 @@ static void handleFiles() {
   String out = webPageStart(
     D_WEB_FILES_HEADING,
     D_WEB_FILES_SUBTITLE,
-    Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/screensavers'>", D_WEB_NAV_SCREENSAVER, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a>"}).c_str(),
+    Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/bookmarks'>", D_WEB_NAV_BOOKMARKS, "</a><a href='/screensavers'>", D_WEB_NAV_SCREENSAVER, "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"}).c_str(),
     true
   );
 

@@ -550,7 +550,7 @@ static void handleSleepEditorPage() {
 
   String out = webPageStart(D_WEB_SS_TITLE, D_WEB_SS_SUBTITLE,
                             Language::join({"<a href='/'>", D_WEB_NAV_HOME,
-                                            "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a>"})
+                                            "</a><a href='/settings'>", D_WEB_NAV_SETTINGS, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"})
                                 .c_str(),
                             true);
   out.reserve(out.length() + 8000);

@@ -250,7 +250,7 @@ static void handleSettings() {
       Language::join({D_WEB_SETTINGS_SUBTITLE_PREFIX, FW_VERSION, D_WEB_SETTINGS_SUBTITLE_SUFFIX})
           .c_str(),
       Language::join({"<a href='/'>", D_WEB_NAV_HOME, "</a><a href='/screensavers'>",
-                      D_WEB_NAV_SCREENSAVER, "</a>"})
+                      D_WEB_NAV_SCREENSAVER, "</a><a href='/tarot'>", D_WEB_NAV_TAROT, "</a>"})
           .c_str());
   if (alertText.length() > 0) {
     out += "<script>window.onload=function(){alert(";

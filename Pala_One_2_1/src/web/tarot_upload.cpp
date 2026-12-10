@@ -36,22 +36,7 @@ button,input{font:inherit;margin:.2rem 0}
 .c{border:1px solid #888;border-radius:6px;padding:.2rem .5rem}
 .c button{border:0;background:none;color:#c00;cursor:pointer}
 #log{white-space:pre-wrap;font:13px monospace}
-canvas{border:1px solid #888;image-rendering:pixelated;width:250px;max-width:100%}
-</style>
-<h1>Tarot deck</h1>
-<p id="info">Loading...</p>
-<div id="grid"></div>
-<h2>Add cards</h2>
-<p><input type="file" id="f" accept="image/*" multiple></p>
-<p><label>Start at slot <input type="number" id="slot" min="0" value="0" style="width:4rem"></label></p>
-<p>
-<label><input type="checkbox" id="rot" checked> Rotate 90&deg; (portrait cards)</label><br>
-<label><input type="checkbox" id="dith" checked> Dither</label><br>
-<label><input type="checkbox" id="inv"> Invert</label>
-</p>
-<p><button id="go">Convert &amp; upload</button></p>
-<canvas id="pv" width="250" height="122"></canvas>
-<div id="log"></div>
+canvas{border:1px solid #888;image-rendering:pixelated;width:250px;max-width:100%}</style><h1>Tarot deck</h1><p id="info">Loading...</p><div id="grid"></div><h2>Add cards</h2><p><input type="file" id="f" accept="image/*" multiple></p><p><label>Start at slot <input type="number" id="slot" min="0" value="0" style="width:4rem"></label></p><p><label><input type="checkbox" id="rot" checked> Rotate 90&deg; (portrait cards)</label><br><label><input type="checkbox" id="dith" checked> Dither</label><br><label><input type="checkbox" id="inv"> Invert</label></p><p><button id="go">Convert &amp; upload</button></p><canvas id="pv" width="250" height="122"></canvas><div id="log"></div>
 <script>
 const W=250,H=122,$=id=>document.getElementById(id);
 const log=t=>{$('log').textContent+=t+'\n'};
@@ -113,8 +98,7 @@ $('go').onclick=async()=>{
   }
   $('go').disabled=false;refresh();
 };
-refresh();
-</script>
+refresh();</script>
 )HTML";
 
 static void handleTarotUploadDone() {
