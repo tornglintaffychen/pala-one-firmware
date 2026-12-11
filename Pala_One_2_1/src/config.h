@@ -43,7 +43,8 @@
 #endif
 
 #if DEBUG_BUILD
-  #define LIB_HEADER_TITLE "Pala One " BUILD_GIT_HASH
+  // #define LIB_HEADER_TITLE "Pala One " BUILD_GIT_HASH
+  #define LIB_HEADER_TITLE "Two Nerds In A Pod"
 #else
   #define LIB_HEADER_TITLE "Pala One"
 #endif
