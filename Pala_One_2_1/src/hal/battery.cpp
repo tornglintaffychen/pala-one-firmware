@@ -336,26 +336,36 @@ void drawBatteryTopRight(bool extended)
   if (pct > 100)
     pct = 100;
 
-  char extendedInfo[11];
-  int icon_extendedInfo_spacing = 5;
-  if (extended) {
-    // Select the face before the first getUTF8Width below: the layout and the
-    // print at the end have to agree, and the caller leaves whatever it used.
-    Font::useUiSmall();
-    snprintf(extendedInfo, sizeof(extendedInfo), "%d%%/%.2fV", pct, readBatteryVoltageRaw());
+  char label[16];
+  int labelSpacing = 4;
+  Font::useUiSmall();
+  if (!s_battery.valid) {
+    snprintf(label, sizeof(label), "--");
+  } else if (extended) {
+    snprintf(label, sizeof(label), "%d%%/%.2fV", pct, readBatteryVoltageRaw());
+  } else {
+    snprintf(label, sizeof(label), "%d%%", pct);
   }
-  int xIcon = SCREEN_W - MARGIN_X - iconW - 2 - (extended ? u8g2.getUTF8Width(extendedInfo) + icon_extendedInfo_spacing : 0);
+
+  int labelW = u8g2.getUTF8Width(label);
+  int xIcon = SCREEN_W - MARGIN_X - iconW - 2;
+  int adornOffset = (s_battery.charging || batteryLow()) ? kTopRightAdornW : 0;
+  int xText = xIcon - labelSpacing - labelW - adornOffset;
   int yIcon = 2;
 
-  // Clear previous icons
-  gfx.fillRect(xIcon, yIcon, iconW + (extended ? u8g2.getUTF8Width(extendedInfo) + icon_extendedInfo_spacing : 0), iconH, 0);
+  // Clear wider left margin so shorter labels (e.g., "1%" after "92%") don't leave old pixels
+  int clearLeft = (xText < (xIcon - kTopRightAdornW)) ? xText : (xIcon - kTopRightAdornW);
+  clearLeft -= 8;
+  if (clearLeft < 0)
+    clearLeft = 0;
+  int clearRight = xIcon + iconW + 3;
+  gfx.fillRect(clearLeft, yIcon - 1, clearRight - clearLeft, iconH + 3, 0);
 
   drawBattery(xIcon, yIcon);
 
-  if (extended) {
-    u8g2.setCursor(xIcon + iconW + icon_extendedInfo_spacing, yIcon + iconH - 1);
-    u8g2.print(extendedInfo);
-  }
+  u8g2.setCursor(xText, yIcon + iconH - 1);
+  u8g2.print(label);
+  Font::useBody();
 }
 
 void drawBatteryBottomLeft()
