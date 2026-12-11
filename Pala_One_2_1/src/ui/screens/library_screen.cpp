@@ -224,12 +224,12 @@ void LibraryScreen::onButton(const ButtonEvent &e) {
     return;
   }
 
-  // Goes to the previous element (not supported in legacy)
-  if (!NavigationProfile::readingFocused() && Gestures::isNonLegacyAction(e, ACTION_PREV)) {
-    s_cursor--;
-
-    if (s_cursor < 0) {
-      s_cursor = s_entryCount - 1;
+  // Goes to the previous element (supports 3-click even in legacy mode)
+  if (!NavigationProfile::readingFocused() &&
+      (Gestures::isNonLegacyAction(e, ACTION_PREV) ||
+       (Gestures::legacyControlsOn() && e.kind == ButtonEvent::Triple))) {
+    if (s_entryCount > 0) {
+      s_cursor = (s_cursor - 1 + s_entryCount) % s_entryCount;
     }
     draw();
     return;
